@@ -1,0 +1,12 @@
+[package]
+name = "rb-ai"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Unused AI provider trait stub for RepoBlueprint (100% offline deterministic core)"
+
+[dependencies]
+rb-core.workspace = true
+thiserror.workspace = true

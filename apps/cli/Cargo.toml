@@ -1,0 +1,19 @@
+[package]
+name = "repoblueprint"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "RepoBlueprint CLI for deterministic local codebase intelligence"
+
+[[bin]]
+name = "repoblueprint"
+path = "src/main.rs"
+
+[dependencies]
+rb-core.workspace = true
+rb-engine.workspace = true
+clap.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true

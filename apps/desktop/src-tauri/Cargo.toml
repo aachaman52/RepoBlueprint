@@ -1,0 +1,24 @@
+[package]
+name = "repoblueprint-desktop"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+repository = "https://github.com/aachman52/RepoBlueprint"
+authors = ["Aachman Studios"]
+description = "Native desktop shell for RepoBlueprint powered by Tauri 2"
+
+[lib]
+name = "repoblueprint_desktop_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+rb-core.workspace = true
+rb-engine.workspace = true
+blake3.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
